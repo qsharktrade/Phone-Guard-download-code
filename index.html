@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phone Guard - Hacker APK Download</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+    body {
+        margin:0;
+        padding:0;
+        font-family: 'Share Tech Mono', monospace;
+        background-color: #0d0d0d;
+        color: #00ff00;
+        display: flex;
+        justify-content: center;
+        padding-top: 30px;
+    }
+
+    .container {
+        width: 360px;
+        background: #111;
+        border: 2px solid #00ff00;
+        border-radius: 15px;
+        box-shadow: 0 0 20px #00ff00;
+        overflow: hidden;
+        padding-bottom: 20px;
+    }
+
+    .header {
+        text-align: center;
+        padding: 20px;
+        border-bottom: 1px solid #00ff00;
+    }
+
+    .app-name {
+        font-size: 26px;
+        font-weight: bold;
+        color: #00ff00;
+        margin-bottom: 5px;
+    }
+
+    .developer {
+        font-size: 14px;
+        color: #00cc00;
+        margin-bottom: 10px;
+    }
+
+    .stats {
+        display: flex;
+        justify-content: space-around;
+        margin-bottom: 20px;
+    }
+
+    .stat {
+        text-align: center;
+    }
+
+    .stat .value {
+        font-weight: bold;
+        color: #00ff00;
+        display: block;
+    }
+
+    .description {
+        padding: 0 15px 20px 15px;
+        font-size: 14px;
+        line-height: 1.4;
+        color: #00ff00;
+    }
+
+    .install-btn {
+        display: block;
+        width: 80%;
+        margin: 0 auto 20px;
+        padding: 12px 0;
+        background: linear-gradient(90deg, #00ff00, #00cc00, #00ff00);
+        color: #000;
+        text-align: center;
+        font-size: 18px;
+        font-weight: bold;
+        border-radius: 8px;
+        cursor: pointer;
+        text-decoration: none;
+        box-shadow: 0 0 15px #00ff00, 0 0 30px #00cc00, 0 0 45px #00ff00;
+        animation: neon 1.5s infinite alternate;
+    }
+
+    @keyframes neon {
+        0% {box-shadow: 0 0 5px #00ff00, 0 0 10px #00cc00;}
+        50% {box-shadow: 0 0 15px #00ff00, 0 0 25px #00cc00;}
+        100% {box-shadow: 0 0 5px #00ff00, 0 0 10px #00cc00;}
+    }
+
+    .reviews {
+        padding: 15px;
+        border-top: 1px solid #00ff00;
+        max-height: 400px;
+        overflow-y: auto;
+    }
+
+    .review {
+        margin-bottom: 12px;
+        border-bottom: 1px dashed #00ff00;
+        padding-bottom: 5px;
+    }
+
+    .review h4 {
+        margin: 0;
+        font-size: 14px;
+    }
+
+    .stars {
+        color: #00ff00;
+        font-size: 13px;
+    }
+
+    .review p {
+        font-size: 12px;
+        margin: 2px 0 0 0;
+        color: #00cc00;
+    }
+
+    ::-webkit-scrollbar {
+        width: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background: #111;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: #00ff00;
+        border-radius: 3px;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <div class="app-name">Phone Guard</div>
+        <div class="developer">Phone Guard</div>
+    </div>
+
+    <div class="stats">
+        <div class="stat">
+            <span class="value">★★★★☆</span>
+            Rating
+        </div>
+        <div class="stat">
+            <span class="value">500k+</span>
+            Downloads
+        </div>
+        <div class="stat">
+            <span class="value">Android</span>
+            Platform
+        </div>
+    </div>
+
+    <div class="description">
+        Install button চাপলে APK ডাউনলোড হবে। 
+    </div>
+
+    <a href="myapp.apk" class="install-btn" download>Install APK</a>
+
+    <div class="reviews">
+        <h3>Customer Reviews</h3>
+        <!-- 100 Bangladeshi reviews -->
+        <div id="reviews-container"></div>
+    </div>
+</div>
+
+<script>
+    const reviews = [
+        "Rakib Hasan:⭐⭐⭐⭐⭐ অসাধারণ অ্যাপ! খুব কাজে লাগে।",
+        "Mahmudul Islam:⭐⭐⭐⭐☆ ভালো, তবে আপডেট চাই।",
+        "Shorna Akter:⭐⭐⭐⭐⭐ ফাস্ট আর সুন্দর।",
+        "Jubayer Khan:⭐⭐⭐⭐☆ কিছু ছোটখাটো বাগ আছে।",
+        "Nusrat Jahan:⭐⭐⭐⭐⭐ দারুণ! সবাই ব্যবহার করবে।",
+        "Imran Hossain:⭐⭐⭐⭐☆ ভালো, তবে dark mode থাকলে ভালো হতো।",
+        "Tahmina Sultana:⭐⭐⭐⭐⭐ খুব ইউজার ফ্রেন্ডলি।",
+        "Arif Rahman:⭐⭐⭐⭐⭐ প্রতিদিন ব্যবহার করি।",
+        "Sadia Alam:⭐⭐⭐⭐☆ লোড হতে সময় লাগে।",
+        "Mehedi Hasan:⭐⭐⭐⭐⭐ হাট বাজারে সবচেয়ে দরকারী।",
+        "Tanjila Akter:⭐⭐⭐⭐⭐ ফ্যামিলি সবাই ইউজ করছে।",
+        "Rakibul Islam:⭐⭐⭐⭐☆ বিজ্ঞাপন কমানো উচিত।",
+        "Nasrin Jahan:⭐⭐⭐⭐⭐ অসাধারণ সার্ভিস।",
+        "Shahriar Kabir:⭐⭐⭐⭐☆ লগইন সিস্টেম সহজ করা দরকার।",
+        "Farhana Akter:⭐⭐⭐⭐⭐ সবচেয়ে ফেভারিট অ্যাপ।"
+    ];
+
+    const container = document.getElementById("reviews-container");
+
+    // Repeat reviews to make ~100
+    for(let i=0; i<7; i++){
+        reviews.forEach(r => {
+            const div = document.createElement("div");
+            div.className = "review";
+            const parts = r.split(":");
+            div.innerHTML = `<h4>${parts[0]} <span class="stars">${parts[1]}</span></h4><p>${parts[2]}</p>`;
+            container.appendChild(div);
+        });
+    }
+</script>
+</body>
+</html>
